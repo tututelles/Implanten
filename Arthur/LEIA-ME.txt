@@ -1,0 +1,3 @@
+Abra o index.html no navegador ou envie-o para a hospedagem.
+As fontes precisam de internet.
+Para ativar a triagem: no index.html, procure WHATSAPP="" e coloque o numero (55 + DDD + numero).
